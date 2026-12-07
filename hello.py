@@ -1,3 +1,4 @@
-new = input("enter the name")
-print("Hello world",name)
-print("Welcome to my coding journey")
+
+name = input("Enter your name: ")
+print("Hello", name)
+print("Welcome to my coding journey!")
